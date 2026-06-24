@@ -1,0 +1,13 @@
+--- Exposure Model Final Metrics ---
+
+Overall Accuracy: 75.97%
+
+              precision    recall  f1-score   support
+
+      Normal       0.63      0.57      0.60       468
+ OverExposed       0.80      0.64      0.71       915
+UnderExposed       0.78      0.89      0.83      1513
+
+    accuracy                           0.76      2896
+   macro avg       0.73      0.70      0.71      2896
+weighted avg       0.76      0.76      0.75      2896

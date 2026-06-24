@@ -1,0 +1,10 @@
+--- Composition Model Final Metrics ---
+
+              precision    recall  f1-score   support
+
+good_framing       0.80      0.91      0.85      1215
+poor_framing       0.86      0.71      0.78       966
+
+    accuracy                           0.82      2181
+   macro avg       0.83      0.81      0.82      2181
+weighted avg       0.83      0.82      0.82      2181

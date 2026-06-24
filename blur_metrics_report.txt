@@ -1,0 +1,12 @@
+--- Blur Model Final Metrics ---
+
+Overall Accuracy: 85.62%
+
+              precision    recall  f1-score   support
+
+      blurry       0.91      0.80      0.85        76
+       sharp       0.81      0.91      0.86        70
+
+    accuracy                           0.86       146
+   macro avg       0.86      0.86      0.86       146
+weighted avg       0.86      0.86      0.86       146
